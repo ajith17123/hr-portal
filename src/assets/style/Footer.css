@@ -1,0 +1,116 @@
+.foot-sec {
+    background-color: #0f172a;
+    border-top: 1px solid #1e293b;
+    width: 100%;
+    font-family: 'Segoe UI', Roboto, sans-serif;
+}
+.foot-sec .f-brand {
+    font-size: 1.5rem;
+    font-weight: 700;
+    color: #ffffff;
+    letter-spacing: -0.02em;
+    margin-bottom: 12px;
+}
+.foot-sec .f-para {
+    font-size: 0.9rem;
+    line-height: 1.6;
+    color: #64748b;
+    max-width: 360px;
+    align-items: center;
+    justify-content: center;
+    text-align: justify;
+    margin-left: 50px;
+}
+.foot-sec .footer-head {
+    font-size: 0.8rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    color: #94a3b8; 
+    letter-spacing: 0.08em;
+    margin-bottom: 16px;
+}
+.foot-sec .footer-menu-list {
+    padding-left: 0;
+    margin-bottom: 0;
+    text-decoration: none;
+}
+.foot-sec .footer-menu-list li {
+    list-style: none; 
+    margin-bottom: 10px;
+    text-decoration: none;
+}
+.foot-sec .f-menu-link {
+    font-size: 0.9rem;
+    font-weight: 500;
+    color: #64748b !important;
+    text-decoration: none !important;
+    transition: all 0.2s ease-in-out;
+}
+.foot-sec .f-menu-link:hover {
+    color: #38bdf8 !important; 
+    padding-left: 4px;
+}
+.foot-sec .support-box {
+    background-color: #1e293b;
+    border: 1px solid #334155;
+    padding: 16px;
+    border-radius: 8px;
+    display: inline-block;
+    width: 100%;
+    max-width: 280px;
+}
+.foot-sec .foot-support {
+    font-size: 0.88rem;
+    margin-bottom: 8px;
+    display: flex;
+    align-items: center;
+}
+.foot-sec .foot-link-action {
+    text-decoration: none !important; 
+    color: #94a3b8 !important;       
+    display: flex;
+    align-items: center;
+    gap: 10px;                      
+    width: 100%;
+    transition: transform 0.2s ease;
+}
+.foot-sec .foot-link-action:hover {
+    color: #38bdf8 !important;      
+}
+.foot-sec .foot-link-action i {
+    color: #38bdf8; 
+    font-size: 1rem;
+    display: inline-block;
+}
+.foot-sec .footer-copy-para {
+    font-size: 0.85rem;
+    color: #475569;
+    border-top: 1px solid rgba(30, 41, 59, 0.7);
+    padding-top: 20px;
+    margin-bottom: 0;
+    justify-content: center !important;
+    align-items: center !important;
+}
+.foot-sec .copy-span {
+    color: #94a3b8;
+    font-weight: 600;
+}
+
+
+@media (max-width: 768px) {
+    .foot-sec {
+        text-align: center; 
+    }
+    .foot-sec .f-para {
+        margin: 0 auto 20px auto;
+        margin-left: 0;
+    }
+    .foot-sec .foot-support {
+        justify-content: center; 
+    }
+    .foot-sec .foot-link-action {
+        justify-content: center !important;
+    }
+}
+
+

@@ -1,0 +1,87 @@
+.nav-sec {
+    background-color: #0f172a;
+    position: sticky;
+    top: 0;
+}
+.nav-sec .navbar{
+    padding: 14px 20px !important;
+}
+.nav-sec .navbar-brand {
+    font-family: 'Segoe UI', Roboto, sans-serif;
+    font-weight: 700;
+    font-size: 1.4rem;
+    color: #ffffff !important;
+    letter-spacing: 0.02rem;
+    display: flex;
+    align-items: center;
+    transition: color 0.3s ease;
+}
+.nav-sec .navbar-brand:hover {
+    color: #94a3b8 !important;
+}
+.nav-sec .navbar-nav {
+    align-items: center;
+}
+.nav-sec .nav-item {
+    margin: 0 4px;
+}
+.nav-sec .nav-link {
+    color: #94a3b8 !important;
+    font-size: 0.95rem;
+    font-weight: 500;
+    padding: 8px 14px !important;
+    border-radius: 6px;
+    transition: 0.2s ease-in-out;
+}
+.nav-sec .nav-link:hover {
+    color: #ffffff !important;
+    background-color: rgba(255, 255, 255, 0.05);
+}
+.nav-sec .nav-btn {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    margin-left: 20px;
+}
+.nav-sec .btn-nav1,
+.nav-sec .btn-nav2 {
+    border: none;
+    padding: 0;
+    background: transparent;
+    transition: transform 0.2s ease;
+}
+.nav-sec .but-nav-link1,
+.nav-sec .but-nav-link2 {
+    text-decoration: none !important;
+    font-size: 0.9rem;
+    font-weight: 600;
+    padding: 9px 18px;
+    border-radius: 6px;
+    display: flex;
+    align-items: center;
+    gap: 8px; 
+    transition: all 0.2s ease-in-out;
+}
+.nav-sec .but-nav-link1 {
+    background-color: #1e293b;
+    color: #38bdf8 !important;
+    border: 1px solid #334155;
+}
+.nav-sec .but-nav-link1:hover {
+    background-color: #334155;
+    color: #ffffff !important;
+}
+.nav-sec .but-nav-link2 {
+    background-color: rgba(239, 68, 68, 0.1); 
+    color: #ef4444 !important;
+    border: 1px solid rgba(239, 68, 68, 0.2);
+}
+.nav-sec .but-nav-link2:hover {
+    background-color: #ef4444;
+    color: #ffffff !important;
+}
+.nav-sec .btn-nav1:hover,
+.nav-sec .btn-nav2:hover {
+    transform: translateY(-1px);
+}
+

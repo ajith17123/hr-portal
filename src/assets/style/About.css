@@ -1,0 +1,110 @@
+.attendance-sec {
+    background-color: #0f172a; 
+    font-family: 'Segoe UI', Roboto, sans-serif;
+    padding-left: 1.5rem;
+    padding-right: 1.5rem;
+}
+.attendance-sec .atten-title {
+    color: #ffffff;
+    font-size: 1.75rem;
+    font-weight: 700;
+    letter-spacing: -0.02em;
+}
+.attendance-sec .atten-para {
+    color: #64748b;
+    font-size: 0.9rem;
+    margin-bottom: 0;
+}
+.attendance-sec .stat-mini-box {
+    background-color: #1e293b;
+    border: 1px solid #334155;
+    border-radius: 12px;
+    padding: 24px;
+    transition: transform 0.2s ease;
+}
+.attendance-sec .stat-mini-box:hover {
+    transform: translateY(-2px);
+    border-color: #475569;
+}
+.attendance-sec .stat-para {
+    color: #94a3b8;
+    font-size: 0.8rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.06em;
+    display: block;
+    margin-bottom: 8px;
+}
+.attendance-sec .stat-title {
+    color: #ffffff;
+    font-size: 1.85rem;
+    font-weight: 700;
+    margin-bottom: 0;
+    display: flex;
+    gap: 8px;
+}
+.attendance-sec .stat-min-s {
+    color: #64748b;
+    font-size: 0.85rem;
+    font-weight: 500;
+    margin-left: 4px;
+}
+.attendance-sec .table-card-wrapper {
+    background-color: #1e293b;
+    border: 1px solid #334155;
+    border-radius: 16px;
+    padding: 30px;
+    margin-top: 30px;
+}
+.attendance-sec .table-title {
+    color: #ffffff;
+    font-size: 1rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+    margin-bottom: 24px;
+    padding-left: 12px;
+}
+.attendance-sec .table-custom {
+    width: 100%;
+}
+.attendance-sec .table-custom th {
+    background-color: #0f172a;
+    color: #94a3b8;
+    font-size: 0.8rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+    padding: 16px 20px;
+    border-bottom: 2px solid #334155;
+}
+.attendance-sec .table-custom tr {
+    transition: background-color 0.15s ease;
+}
+.attendance-sec .table-custom tbody tr:hover {
+    background-color: rgba(255, 255, 255, 0.02); 
+}
+.attendance-sec .table-custom td {
+    padding: 16px 20px;
+    border-bottom: 1px solid #334155;
+    color: #cbd5e1;
+    font-size: 0.9rem;
+}
+
+@media (max-width: 768px) {
+    .attendance-sec {
+        padding-left: 1rem;
+        padding-right: 1rem;
+    }
+    .attendance-sec .table-card-wrapper {
+        padding: 20px;
+    }
+    .attendance-sec .stat-title {
+        font-size: 1.5rem;
+    }
+}
+
+
+
+
+
